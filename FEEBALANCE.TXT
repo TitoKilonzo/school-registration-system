@@ -1,0 +1,4 @@
+FEE BALANCE REPORT - PAGE   1
+STUDENT NAME                    CLASS   FEE BALANCE
+------------------------------  ------  -----------
+Ken, Walibora                   F3E      30,000.00
