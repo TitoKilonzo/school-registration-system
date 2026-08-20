@@ -1,4 +1,4 @@
-# Project 4 — School Student Registration System
+# School Student Registration System
 
 COBOL system for a secondary school: register students, enrol them in
 subjects, record exam marks, look up profiles, and generate a class
